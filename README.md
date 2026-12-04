@@ -1,15 +1,11 @@
 # 🧑‍💻 Rodrigo da Silva
-
 ### Desenvolvedor Back-end Java
-
 Olá! Sou Rodrigo da Silva, apaixonado por tecnologia, programação e desenvolvimento de soluções.
-
 Atualmente, estou direcionando meus estudos para o desenvolvimento Back-end com Java, buscando aprimorar meus conhecimentos em lógica de programação, orientação a objetos, banco de dados e desenvolvimento de APIs.
 
 Também tenho experiência em sistemas embarcados, automação e Internet das Coisas (IoT), desenvolvendo projetos utilizando ESP32 e comunicação entre dispositivos.
 
 Meu objetivo é evoluir constantemente como desenvolvedor na área de tecnologia.
-
 ### Linguagens e Tecnologias
 
 **Programação e Desenvolvimento**
