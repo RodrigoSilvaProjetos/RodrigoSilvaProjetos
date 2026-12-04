@@ -1,6 +1,6 @@
 # 🧑‍💻 Rodrigo da Silva
 
-### Desenvolvedor Back-end Java | ADS | Tecnologia e IoT
+### Desenvolvedor Back-end Java
 
 Olá! Sou Rodrigo da Silva, apaixonado por tecnologia, programação e desenvolvimento de soluções.
 
